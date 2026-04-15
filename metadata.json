@@ -1,0 +1,5 @@
+{
+  "name": "SoulWriter",
+  "description": "An AI-powered content editor that forces the 'human fingerprint' into your writing by highlighting AI-tells and requiring manual soul injection.",
+  "requestFramePermissions": []
+}
